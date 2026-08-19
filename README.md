@@ -11,11 +11,11 @@ Small FastF1-based tools for turning Formula 1 telemetry into replayable visuali
 
 ## Demo
 
-[![F1 race replay demo](demo-preview.jpg)](https://raw.githubusercontent.com/charansaiponnada/FastF1-trail/main/demo.mp4)
+[![F1 race replay demo](demo.gif)](https://raw.githubusercontent.com/charansaiponnada/FastF1-trail/main/demo.mp4)
 
-Click the preview to play `demo.mp4`.
+The demo plays automatically and loops. Click it to open the full-quality `demo.mp4`.
 
-FastF1 stores downloaded session data in `f1_cache/`. The cache, exported data, and rendered videos are intentionally ignored by Git; `demo.mp4` and `demo-preview.jpg` are the committed demo assets used above.
+FastF1 stores downloaded session data in `f1_cache/`. The cache, exported data, and rendered videos are intentionally ignored by Git; `demo.mp4` and `demo.gif` are the committed demo assets used above.
 
 ## Requirements
 
