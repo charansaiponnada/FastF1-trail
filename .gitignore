@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# FastF1's local telemetry cache
+f1_cache/
+
+# Generated replay data and rendered media
+race_data.json
+*.mp4
