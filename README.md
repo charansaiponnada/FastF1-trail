@@ -11,8 +11,8 @@ Small FastF1-based tools for turning Formula 1 telemetry into replayable visuali
 
 ## Demo
 
-<video src="./demo.mp4" controls muted loop width="720">
-	<a href="./demo.mp4">Watch the demo video</a>
+<video src="https://raw.githubusercontent.com/charansaiponnada/FastF1-trail/main/demo.mp4" controls muted loop width="720">
+	<a href="https://raw.githubusercontent.com/charansaiponnada/FastF1-trail/main/demo.mp4">Watch the demo video</a>
 </video>
 
 FastF1 stores downloaded session data in `f1_cache/`. The cache, exported data, and rendered videos are intentionally ignored by Git; `demo.mp4` is the committed exception used above.
