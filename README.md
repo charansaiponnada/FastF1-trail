@@ -9,7 +9,13 @@ Small FastF1-based tools for turning Formula 1 telemetry into replayable visuali
 - `race_replay.html` - browser replay with a track map, timing tower, playback controls, and speed controls.
 - `Monaco_2026_race_animation.py` - renders a lightweight 2D replay to an MP4 using Matplotlib and FFmpeg.
 
-FastF1 stores downloaded session data in `f1_cache/`. The cache, exported data, and rendered video are intentionally ignored by Git because they can be regenerated.
+## Demo
+
+<video src="./demo.mp4" controls muted loop width="720">
+	<a href="./demo.mp4">Watch the demo video</a>
+</video>
+
+FastF1 stores downloaded session data in `f1_cache/`. The cache, exported data, and rendered videos are intentionally ignored by Git; `demo.mp4` is the committed exception used above.
 
 ## Requirements
 

@@ -9,3 +9,4 @@ f1_cache/
 # Generated replay data and rendered media
 race_data.json
 *.mp4
+!demo.mp4
